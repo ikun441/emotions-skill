@@ -7,6 +7,23 @@
 [![deps](https://img.shields.io/badge/dependencies-stdlib%20only-success)]()
 [![MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-lightgrey)](LICENSE)
 
+<!-- project-film:start -->
+
+## 90 秒项目短片
+
+<a href=".github/media/promo.mp4">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset=".github/media/poster.png">
+    <img src=".github/media/preview.gif" alt="emotions-skill · 90 秒项目短片" width="960">
+  </picture>
+</a>
+
+[观看完整短片](.github/media/promo.mp4) · [静态封面](.github/media/poster.png) · [中文字幕](.github/media/captions.vtt) · [可编辑源码](.github/media/promo-source.zip)
+
+90 秒 · 1080p · 原创配乐。功能动效采用已标注的示例数据，具体能力与限制以本文档为准。
+
+<!-- project-film:end -->
+
 ## ✨ 项目简介
 
 **emotions-skill** 是一个 [CodeArts Skill](https://developer.huaweicloud.com/competition/information/1300000350/introduction)，为 AI/Agent 建立可持久化的 **"人格 + 情绪"状态机**：
