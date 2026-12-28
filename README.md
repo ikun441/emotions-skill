@@ -5,7 +5,7 @@
 [![tests](https://img.shields.io/badge/tests-46%20passed-brightgreen)]()
 [![python](https://img.shields.io/badge/python-3.9%2B-blue)]()
 [![deps](https://img.shields.io/badge/dependencies-stdlib%20only-success)]()
-[![license](https://img.shields.io/badge/license-MIT-lightgrey)]()
+[![MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-lightgrey)](LICENSE)
 
 ## ✨ 项目简介
 
@@ -248,7 +248,7 @@ valence 逐步回升，体现**情绪记忆**与**人格调制**（高神经质�
 
 ## 📄 许可证
 
-MIT License
+本项目的原创内容采用 [MITNC-1.0（MIT + NO CLAUDE）](LICENSE) 许可。第 2 条明确排除 Anthropic, PBC、其关联方及该条列明的其他主体。
 
 ---
 
